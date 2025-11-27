@@ -1,0 +1,52 @@
+.number-filter-container {
+  text-align: center;
+  padding: 25px;
+  margin: 30px auto;
+  width: 350px;
+  background: #f8f8f8;
+  border-radius: 12px;
+  font-family: "Arial", sans-serif;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.search-box {
+  width: 90%;
+  padding: 10px;
+  border: 2px solid #777;
+  border-radius: 8px;
+  font-size: 1rem;
+  margin-top: 10px;
+  outline: none;
+}
+
+.search-box:focus {
+  border-color: #c4cbc4;
+}
+
+.number-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.even-item {
+  padding: 10px;
+  margin: 8px 0;
+  font-size: 1.2rem;
+  background: #aef3ae;
+  color: white;
+  border-radius: 8px;
+  transition: 0.3s ease;
+  font-weight: bold;
+}
+
+.even-item:hover {
+  background: #3e8e41;
+  transform: scale(1.05);
+}
+
+.no-result {
+  margin-top: 15px;
+  font-size: 1rem;
+  color: #444;
+}
